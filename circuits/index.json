@@ -2,8 +2,8 @@
     "schemaVersion": 1,
     "dataThrough": {
         "season": 2026,
-        "round": 21,
-        "raceName": "Las Vegas Grand Prix"
+        "round": 22,
+        "raceName": "Qatar Grand Prix"
     },
     "files": {
         "circuit": "circuits/{circuitId}.json",
@@ -17,38 +17,6 @@
         "missingTimes": "missingTimes lists races on a layout whose lap or pole time is missing from the race data; a record may be faster than shown until they are filled."
     },
     "circuits": [
-        {
-            "circuitId": "losail",
-            "name": "Lusail International Circuit",
-            "shortName": "Lusail",
-            "location": {
-                "locality": "Lusail",
-                "country": "Qatar",
-                "lat": 25.49,
-                "long": 51.4542
-            },
-            "status": "current",
-            "hasGuide": true,
-            "lengthKm": 5.419,
-            "turns": 16,
-            "firstSeason": 2021,
-            "lastSeason": 2025,
-            "raceCount": 4,
-            "lastWinner": {
-                "driverId": "max_verstappen",
-                "name": "Max Verstappen",
-                "constructorId": "red_bull",
-                "constructor": "Red Bull",
-                "season": 2025
-            },
-            "nextRace": {
-                "season": 2026,
-                "round": 22,
-                "raceName": "Qatar Grand Prix",
-                "date": "2026-11-29",
-                "time": "16:00:00Z"
-            }
-        },
         {
             "circuitId": "yas_marina",
             "name": "Yas Marina Circuit",
@@ -441,6 +409,32 @@
                 "name": "Max Verstappen",
                 "constructorId": "red_bull",
                 "constructor": "Red Bull",
+                "season": 2026
+            },
+            "nextRace": null
+        },
+        {
+            "circuitId": "losail",
+            "name": "Lusail International Circuit",
+            "shortName": "Lusail",
+            "location": {
+                "locality": "Lusail",
+                "country": "Qatar",
+                "lat": 25.49,
+                "long": 51.4542
+            },
+            "status": "current",
+            "hasGuide": true,
+            "lengthKm": 5.419,
+            "turns": 16,
+            "firstSeason": 2021,
+            "lastSeason": 2026,
+            "raceCount": 5,
+            "lastWinner": {
+                "driverId": "antonelli",
+                "name": "Andrea Kimi Antonelli",
+                "constructorId": "mercedes",
+                "constructor": "Mercedes",
                 "season": 2026
             },
             "nextRace": null

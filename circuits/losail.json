@@ -14,16 +14,10 @@
     "status": "current",
     "hasGuide": true,
     "currentLayoutId": "2021",
-    "nextRace": {
-        "season": 2026,
-        "round": 22,
-        "raceName": "Qatar Grand Prix",
-        "date": "2026-11-29",
-        "time": "16:00:00Z"
-    },
+    "nextRace": null,
     "championship": {
         "firstSeason": 2021,
-        "lastSeason": 2025,
+        "lastSeason": 2026,
         "seasons": [
             [
                 2021,
@@ -31,22 +25,27 @@
             ],
             [
                 2023,
-                2025
+                2026
             ]
         ],
-        "raceCount": 4,
+        "raceCount": 5,
         "lastWinner": {
-            "driverId": "max_verstappen",
-            "name": "Max Verstappen",
-            "constructorId": "red_bull",
-            "constructor": "Red Bull",
-            "season": 2025
+            "driverId": "antonelli",
+            "name": "Andrea Kimi Antonelli",
+            "constructorId": "mercedes",
+            "constructor": "Mercedes",
+            "season": 2026
         },
         "mostWins": [
             {
                 "driverId": "max_verstappen",
                 "name": "Max Verstappen",
                 "count": 3
+            },
+            {
+                "driverId": "antonelli",
+                "name": "Andrea Kimi Antonelli",
+                "count": 1
             },
             {
                 "driverId": "hamilton",
@@ -63,14 +62,14 @@
             {
                 "constructorId": "mercedes",
                 "constructor": "Mercedes",
-                "count": 1
+                "count": 2
             }
         ],
         "mostPoles": [
             {
                 "driverId": "russell",
                 "name": "George Russell",
-                "count": 1
+                "count": 2
             },
             {
                 "driverId": "hamilton",
@@ -111,10 +110,10 @@
                 ],
                 [
                     2023,
-                    2025
+                    2026
                 ]
             ],
-            "raceCount": 4,
+            "raceCount": 5,
             "raceLaps": 57,
             "lapRecord": {
                 "time": "1:22.384",
@@ -140,7 +139,12 @@
             },
             "missingTimes": {
                 "lapRecord": [],
-                "poleRecord": []
+                "poleRecord": [
+                    [
+                        2026,
+                        22
+                    ]
+                ]
             },
             "notes": []
         }
@@ -221,6 +225,7 @@
     ],
     "notes": {
         "championship": "Race counts, wins and poles cover World Championship Grands Prix only, not non-championship races. The Indianapolis 500 (1950-1960) is left out of wins and poles.",
+        "missingTimes": "missingTimes lists races on a layout whose lap or pole time is missing from the race data; a record may be faster than shown until they are filled.",
         "raceLaps": "Race laps is the scheduled distance: the lap count most winners on the layout completed, so shortened races don't change it."
     },
     "races": [
@@ -297,6 +302,25 @@
                 "driverId": "piastri",
                 "name": "Oscar Piastri",
                 "constructorId": "mclaren"
+            },
+            "indy500": false
+        },
+        {
+            "season": 2026,
+            "round": 22,
+            "raceName": "Qatar Grand Prix",
+            "date": "2026-11-29",
+            "layoutId": "2021",
+            "winner": {
+                "driverId": "antonelli",
+                "name": "Andrea Kimi Antonelli",
+                "constructorId": "mercedes",
+                "constructor": "Mercedes"
+            },
+            "pole": {
+                "driverId": "russell",
+                "name": "George Russell",
+                "constructorId": "mercedes"
             },
             "indy500": false
         }
