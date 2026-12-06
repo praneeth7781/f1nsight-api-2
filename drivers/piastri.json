@@ -2,9 +2,9 @@
     "driverId": "piastri",
     "driverCode": "PIA",
     "driverNumber": "81",
-    "lastUpdate": "2026-11-30T23:27:42.972689",
+    "lastUpdate": "2026-12-06T18:45:36.236614",
     "totalWins": 9,
-    "totalPodiums": 30,
+    "totalPodiums": 31,
     "totalPoles": 6,
     "totalDNFs": 5,
     "seasonWins": {
@@ -17,7 +17,7 @@
         "2023": 2,
         "2024": 8,
         "2025": 16,
-        "2026": 4
+        "2026": 5
     },
     "seasonPoles": {
         "2023": 0,
@@ -81,7 +81,8 @@
             "Japanese Grand Prix": "2",
             "Miami Grand Prix": "3",
             "Las Vegas Grand Prix": "3",
-            "Qatar Grand Prix": "3"
+            "Qatar Grand Prix": "3",
+            "Abu Dhabi Grand Prix": "2"
         }
     },
     "DNFs": {
@@ -197,7 +198,8 @@
             "Mexico City Grand Prix": "1:20.690",
             "Brazilian Grand Prix": "1:13.018",
             "Las Vegas Grand Prix": "1:36.334",
-            "Qatar Grand Prix": "1:26.533"
+            "Qatar Grand Prix": "1:26.533",
+            "Abu Dhabi Grand Prix": "1:28.070"
         }
     },
     "finalStandings": {
@@ -219,7 +221,7 @@
         "2026": {
             "year": "2026",
             "position": "7",
-            "points": "182"
+            "points": "200"
         }
     },
     "posAfterRace": {
@@ -516,6 +518,9 @@
                 },
                 "Qatar Grand Prix": {
                     "points": 182.0
+                },
+                "Abu Dhabi Grand Prix": {
+                    "points": 200.0
                 }
             }
         }
@@ -630,7 +635,8 @@
                 "Mexico City Grand Prix": "13",
                 "Brazilian Grand Prix": "6",
                 "Las Vegas Grand Prix": "3",
-                "Qatar Grand Prix": "3"
+                "Qatar Grand Prix": "3",
+                "Abu Dhabi Grand Prix": "2"
             }
         }
     },
@@ -744,7 +750,8 @@
                 "Mexico City Grand Prix": "12",
                 "Brazilian Grand Prix": "10",
                 "Las Vegas Grand Prix": "17",
-                "Qatar Grand Prix": "4"
+                "Qatar Grand Prix": "4",
+                "Abu Dhabi Grand Prix": "5"
             }
         }
     },
@@ -1226,6 +1233,11 @@
                     "",
                     "",
                     ""
+                ],
+                "Abu Dhabi Grand Prix": [
+                    "1:25.028",
+                    "1:24.360",
+                    "1:24.222"
                 ]
             }
         }
@@ -1233,21 +1245,21 @@
     "consistency": {
         "mean": {
             "wins": 2.25,
-            "podiums": 7.5,
+            "podiums": 7.75,
             "poles": 1.5,
-            "points": 245.25
+            "points": 249.75
         },
         "std": {
             "wins": 2.8613807855648994,
-            "podiums": 5.361902647381804,
+            "podiums": 5.2141634036535525,
             "poles": 2.598076211353316,
-            "points": 117.58693592402176
+            "points": 115.40445182054287
         },
         "cv": {
             "wins": 1.2717247935843998,
-            "podiums": 0.7149203529842405,
+            "podiums": 0.672795277890781,
             "poles": 1.7320508075688774,
-            "points": 0.4794574349603334
+            "points": 0.46207988716934084
         }
     },
     "peakSeason": {
@@ -1268,13 +1280,13 @@
         "2023": 10.909090909090908,
         "2024": 5.125,
         "2025": 4.208333333333333,
-        "2026": 7.05
+        "2026": 6.809523809523809
     },
     "avgQualiPositions": {
         "2023": 9.636363636363637,
         "2024": 5.416666666666667,
         "2025": 3.0,
-        "2026": 6.7
+        "2026": 6.619047619047619
     },
     "rates": {
         "wins": {
@@ -1287,7 +1299,7 @@
             "2023": 0.09090909090909091,
             "2024": 0.3333333333333333,
             "2025": 0.6666666666666666,
-            "2026": 0.2
+            "2026": 0.23809523809523808
         },
         "poles": {
             "2023": 0.0,
@@ -1299,13 +1311,13 @@
             "2023": 0.13636363636363635,
             "2024": 0.0,
             "2025": 0.041666666666666664,
-            "2026": 0.05
+            "2026": 0.047619047619047616
         }
     },
-    "winRate": 0.1,
-    "podiumRate": 0.3333333333333333,
-    "poleRate": 0.06666666666666667,
-    "dnfRate": 0.05555555555555555,
+    "winRate": 0.0989010989010989,
+    "podiumRate": 0.34065934065934067,
+    "poleRate": 0.06593406593406594,
+    "dnfRate": 0.054945054945054944,
     "ptwConRate": {
         "2023": -1,
         "2024": -1,
@@ -1409,7 +1421,8 @@
             "Mexico City Grand Prix": -1,
             "Brazilian Grand Prix": 4,
             "Las Vegas Grand Prix": 14,
-            "Qatar Grand Prix": 1
+            "Qatar Grand Prix": 1,
+            "Abu Dhabi Grand Prix": 3
         }
     },
     "raceResults": {
@@ -2707,6 +2720,20 @@
                 "constructorId": "mclaren",
                 "fastestLapRank": 7,
                 "shared": false
+            },
+            "23": {
+                "raceName": "Abu Dhabi Grand Prix",
+                "position": 2,
+                "positionText": "2",
+                "classified": true,
+                "grid": 5,
+                "points": 18.0,
+                "status": "Finished",
+                "outcome": "finished",
+                "cause": null,
+                "constructorId": "mclaren",
+                "fastestLapRank": 6,
+                "shared": false
             }
         }
     },
@@ -2892,7 +2919,7 @@
         "2023": 22,
         "2024": 24,
         "2025": 24,
-        "2026": 20
+        "2026": 21
     },
-    "totalStarts": 90
+    "totalStarts": 91
 }

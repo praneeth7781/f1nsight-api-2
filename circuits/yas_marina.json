@@ -14,39 +14,33 @@
     "status": "current",
     "hasGuide": true,
     "currentLayoutId": "2021",
-    "nextRace": {
-        "season": 2026,
-        "round": 23,
-        "raceName": "Abu Dhabi Grand Prix",
-        "date": "2026-12-06",
-        "time": "13:00:00Z"
-    },
+    "nextRace": null,
     "championship": {
         "firstSeason": 2009,
-        "lastSeason": 2025,
+        "lastSeason": 2026,
         "seasons": [
             [
                 2009,
-                2025
+                2026
             ]
         ],
-        "raceCount": 17,
+        "raceCount": 18,
         "lastWinner": {
             "driverId": "max_verstappen",
             "name": "Max Verstappen",
             "constructorId": "red_bull",
             "constructor": "Red Bull",
-            "season": 2025
+            "season": 2026
         },
         "mostWins": [
             {
-                "driverId": "hamilton",
-                "name": "Lewis Hamilton",
-                "count": 5
-            },
-            {
                 "driverId": "max_verstappen",
                 "name": "Max Verstappen",
+                "count": 6
+            },
+            {
+                "driverId": "hamilton",
+                "name": "Lewis Hamilton",
                 "count": 5
             },
             {
@@ -79,7 +73,7 @@
             {
                 "constructorId": "red_bull",
                 "constructor": "Red Bull",
-                "count": 8
+                "count": 9
             },
             {
                 "constructorId": "mercedes",
@@ -119,6 +113,11 @@
                 "count": 2
             },
             {
+                "driverId": "hadjar",
+                "name": "Isack Hadjar",
+                "count": 1
+            },
+            {
                 "driverId": "norris",
                 "name": "Lando Norris",
                 "count": 1
@@ -153,10 +152,10 @@
             "seasons": [
                 [
                     2021,
-                    2025
+                    2026
                 ]
             ],
-            "raceCount": 5,
+            "raceCount": 6,
             "raceLaps": 58,
             "lapRecord": {
                 "time": "1:25.637",
@@ -610,6 +609,25 @@
             "pole": {
                 "driverId": "max_verstappen",
                 "name": "Max Verstappen",
+                "constructorId": "red_bull"
+            },
+            "indy500": false
+        },
+        {
+            "season": 2026,
+            "round": 23,
+            "raceName": "Abu Dhabi Grand Prix",
+            "date": "2026-12-06",
+            "layoutId": "2021",
+            "winner": {
+                "driverId": "max_verstappen",
+                "name": "Max Verstappen",
+                "constructorId": "red_bull",
+                "constructor": "Red Bull"
+            },
+            "pole": {
+                "driverId": "hadjar",
+                "name": "Isack Hadjar",
                 "constructorId": "red_bull"
             },
             "indy500": false

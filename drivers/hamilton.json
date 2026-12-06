@@ -2,7 +2,7 @@
     "driverId": "hamilton",
     "driverCode": "HAM",
     "driverNumber": "44",
-    "lastUpdate": "2026-11-30T23:27:42.972689",
+    "lastUpdate": "2026-12-06T18:45:36.236614",
     "totalWins": 106,
     "totalPodiums": 209,
     "totalPoles": 105,
@@ -1004,7 +1004,8 @@
             "Mexico City Grand Prix": "1:19.268",
             "Brazilian Grand Prix": "1:13.724",
             "Las Vegas Grand Prix": "1:36.452",
-            "Qatar Grand Prix": "1:26.693"
+            "Qatar Grand Prix": "1:26.693",
+            "Abu Dhabi Grand Prix": "1:27.508"
         }
     },
     "finalStandings": {
@@ -1105,8 +1106,8 @@
         },
         "2026": {
             "year": "2026",
-            "position": "4",
-            "points": "275"
+            "position": "5",
+            "points": "283"
         }
     },
     "posAfterRace": {
@@ -2413,6 +2414,9 @@
                 },
                 "Qatar Grand Prix": {
                     "points": 275.0
+                },
+                "Abu Dhabi Grand Prix": {
+                    "points": 283.0
                 }
             }
         }
@@ -2917,7 +2921,8 @@
                 "Mexico City Grand Prix": "2",
                 "Brazilian Grand Prix": "9",
                 "Las Vegas Grand Prix": "7",
-                "Qatar Grand Prix": "6"
+                "Qatar Grand Prix": "6",
+                "Abu Dhabi Grand Prix": "6"
             }
         }
     },
@@ -3421,7 +3426,8 @@
                 "Mexico City Grand Prix": "1",
                 "Brazilian Grand Prix": "20",
                 "Las Vegas Grand Prix": "11",
-                "Qatar Grand Prix": "9"
+                "Qatar Grand Prix": "9",
+                "Abu Dhabi Grand Prix": "6"
             }
         }
     },
@@ -5533,6 +5539,11 @@
                     "",
                     "",
                     ""
+                ],
+                "Abu Dhabi Grand Prix": [
+                    "1:25.000",
+                    "1:24.578",
+                    "1:24.225"
                 ]
             }
         }
@@ -5542,19 +5553,19 @@
             "wins": 5.3,
             "podiums": 10.45,
             "poles": 5.25,
-            "points": 264.675
+            "points": 265.075
         },
         "std": {
             "wins": 4.196427051671457,
             "podiums": 5.162121656838398,
             "poles": 4.085033659592048,
-            "points": 110.04752098525437
+            "points": 110.09885047083824
         },
         "cv": {
             "wins": 0.7917786889946146,
             "podiums": 0.49398293366874624,
             "poles": 0.7781016494461044,
-            "points": 0.4157835873628199
+            "points": 0.4153498084347383
         }
     },
     "peakSeason": {
@@ -5591,7 +5602,7 @@
         "2023": 6.181818181818182,
         "2024": 6.958333333333333,
         "2025": 8.5,
-        "2026": 5.2727272727272725
+        "2026": 5.304347826086956
     },
     "avgQualiPositions": {
         "2007": 2.588235294117647,
@@ -5613,7 +5624,7 @@
         "2023": 6.090909090909091,
         "2024": 8.391304347826088,
         "2025": 9.375,
-        "2026": 5.363636363636363
+        "2026": 5.391304347826087
     },
     "rates": {
         "wins": {
@@ -5636,7 +5647,7 @@
             "2023": 0.0,
             "2024": 0.08333333333333333,
             "2025": 0.0,
-            "2026": 0.045454545454545456
+            "2026": 0.043478260869565216
         },
         "podiums": {
             "2007": 0.7058823529411765,
@@ -5658,7 +5669,7 @@
             "2023": 0.2727272727272727,
             "2024": 0.20833333333333334,
             "2025": 0.0,
-            "2026": 0.3181818181818182
+            "2026": 0.30434782608695654
         },
         "poles": {
             "2007": 0.35294117647058826,
@@ -5680,7 +5691,7 @@
             "2023": 0.045454545454545456,
             "2024": 0.0,
             "2025": 0.0,
-            "2026": 0.045454545454545456
+            "2026": 0.043478260869565216
         },
         "DNFs": {
             "2007": 0.058823529411764705,
@@ -5702,13 +5713,13 @@
             "2023": 0.045454545454545456,
             "2024": 0.08333333333333333,
             "2025": 0.08333333333333333,
-            "2026": 0.045454545454545456
+            "2026": 0.043478260869565216
         }
     },
-    "winRate": 0.263681592039801,
-    "podiumRate": 0.5199004975124378,
-    "poleRate": 0.26119402985074625,
-    "dnfRate": 0.08706467661691543,
+    "winRate": 0.2630272952853598,
+    "podiumRate": 0.5186104218362283,
+    "poleRate": 0.26054590570719605,
+    "dnfRate": 0.08684863523573201,
     "ptwConRate": {
         "2007": 0.6666666666666666,
         "2008": 0.42857142857142855,
@@ -6171,7 +6182,8 @@
             "Mexico City Grand Prix": -1,
             "Brazilian Grand Prix": 11,
             "Las Vegas Grand Prix": 4,
-            "Qatar Grand Prix": 3
+            "Qatar Grand Prix": 3,
+            "Abu Dhabi Grand Prix": 0
         }
     },
     "raceResults": {
@@ -11841,6 +11853,20 @@
                 "constructorId": "ferrari",
                 "fastestLapRank": 8,
                 "shared": false
+            },
+            "23": {
+                "raceName": "Abu Dhabi Grand Prix",
+                "position": 6,
+                "positionText": "6",
+                "classified": true,
+                "grid": 6,
+                "points": 8.0,
+                "status": "Finished",
+                "outcome": "finished",
+                "cause": null,
+                "constructorId": "ferrari",
+                "fastestLapRank": 2,
+                "shared": false
             }
         }
     },
@@ -12102,7 +12128,7 @@
         "2023": 22,
         "2024": 24,
         "2025": 24,
-        "2026": 22
+        "2026": 23
     },
-    "totalStarts": 402
+    "totalStarts": 403
 }

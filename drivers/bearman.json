@@ -2,7 +2,7 @@
     "driverId": "bearman",
     "driverCode": "BEA",
     "driverNumber": "38",
-    "lastUpdate": "2026-11-30T23:27:42.972689",
+    "lastUpdate": "2026-12-06T18:45:36.236614",
     "totalWins": 0,
     "totalPodiums": 0,
     "totalPoles": 0,
@@ -107,7 +107,8 @@
             "Mexico City Grand Prix": "1:21.068",
             "Brazilian Grand Prix": "1:14.036",
             "Las Vegas Grand Prix": "1:37.312",
-            "Qatar Grand Prix": "1:27.744"
+            "Qatar Grand Prix": "1:27.744",
+            "Abu Dhabi Grand Prix": "1:28.953"
         }
     },
     "finalStandings": {
@@ -124,7 +125,7 @@
         "2026": {
             "year": "2026",
             "position": "13",
-            "points": "23"
+            "points": "24"
         }
     },
     "posAfterRace": {
@@ -347,6 +348,9 @@
                 },
                 "Qatar Grand Prix": {
                     "points": 23.0
+                },
+                "Abu Dhabi Grand Prix": {
+                    "points": 24.0
                 }
             }
         }
@@ -413,7 +417,8 @@
                 "Mexico City Grand Prix": "19",
                 "Brazilian Grand Prix": "17",
                 "Las Vegas Grand Prix": "13",
-                "Qatar Grand Prix": "11"
+                "Qatar Grand Prix": "11",
+                "Abu Dhabi Grand Prix": "10"
             }
         }
     },
@@ -479,7 +484,8 @@
                 "Mexico City Grand Prix": "14",
                 "Brazilian Grand Prix": "6",
                 "Las Vegas Grand Prix": "22",
-                "Qatar Grand Prix": "11"
+                "Qatar Grand Prix": "11",
+                "Abu Dhabi Grand Prix": "14"
             }
         }
     },
@@ -736,6 +742,11 @@
                     "",
                     "",
                     "N/A"
+                ],
+                "Abu Dhabi Grand Prix": [
+                    "1:25.602",
+                    "1:25.548",
+                    "N/A"
                 ]
             }
         }
@@ -745,19 +756,19 @@
             "wins": 0.0,
             "podiums": 0.0,
             "poles": 0.0,
-            "points": 23.666666666666668
+            "points": 24.0
         },
         "std": {
             "wins": 0.0,
             "podiums": 0.0,
             "poles": 0.0,
-            "points": 13.888444437333106
+            "points": 13.880441875771343
         },
         "cv": {
             "wins": 0,
             "podiums": 0,
             "poles": 0,
-            "points": 0.5868356804506946
+            "points": 0.5783517448238059
         }
     },
     "peakSeason": {
@@ -777,12 +788,12 @@
     "avgRacePositions": {
         "2024": 9.666666666666666,
         "2025": 11.791666666666666,
-        "2026": 14.545454545454545
+        "2026": 14.347826086956522
     },
     "avgQualiPositions": {
         "2024": 12.0,
         "2025": 14.208333333333334,
-        "2026": 14.318181818181818
+        "2026": 14.304347826086957
     },
     "rates": {
         "wins": {
@@ -803,13 +814,13 @@
         "DNFs": {
             "2024": 0.0,
             "2025": 0.125,
-            "2026": 0.2727272727272727
+            "2026": 0.2608695652173913
         }
     },
     "winRate": 0.0,
     "podiumRate": 0.0,
     "poleRate": 0.0,
-    "dnfRate": 0.1836734693877551,
+    "dnfRate": 0.18,
     "ptwConRate": {
         "2024": -1,
         "2025": -1,
@@ -869,7 +880,8 @@
             "Mexico City Grand Prix": -5,
             "Brazilian Grand Prix": -11,
             "Las Vegas Grand Prix": 9,
-            "Qatar Grand Prix": 0
+            "Qatar Grand Prix": 0,
+            "Abu Dhabi Grand Prix": 4
         }
     },
     "raceResults": {
@@ -1563,6 +1575,20 @@
                 "constructorId": "haas",
                 "fastestLapRank": 14,
                 "shared": false
+            },
+            "23": {
+                "raceName": "Abu Dhabi Grand Prix",
+                "position": 10,
+                "positionText": "10",
+                "classified": true,
+                "grid": 14,
+                "points": 1.0,
+                "status": "Finished",
+                "outcome": "finished",
+                "cause": null,
+                "constructorId": "haas",
+                "fastestLapRank": 13,
+                "shared": false
             }
         }
     },
@@ -1668,7 +1694,7 @@
     "seasonStarts": {
         "2024": 3,
         "2025": 24,
-        "2026": 22
+        "2026": 23
     },
-    "totalStarts": 49
+    "totalStarts": 50
 }

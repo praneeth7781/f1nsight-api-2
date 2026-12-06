@@ -2,8 +2,8 @@
     "schemaVersion": 1,
     "dataThrough": {
         "season": 2026,
-        "round": 22,
-        "raceName": "Qatar Grand Prix"
+        "round": 23,
+        "raceName": "Abu Dhabi Grand Prix"
     },
     "files": {
         "circuit": "circuits/{circuitId}.json",
@@ -17,38 +17,6 @@
         "missingTimes": "missingTimes lists races on a layout whose lap or pole time is missing from the race data; a record may be faster than shown until they are filled."
     },
     "circuits": [
-        {
-            "circuitId": "yas_marina",
-            "name": "Yas Marina Circuit",
-            "shortName": "Yas Marina",
-            "location": {
-                "locality": "Abu Dhabi",
-                "country": "UAE",
-                "lat": 24.4672,
-                "long": 54.6031
-            },
-            "status": "current",
-            "hasGuide": true,
-            "lengthKm": 5.281,
-            "turns": 16,
-            "firstSeason": 2009,
-            "lastSeason": 2025,
-            "raceCount": 17,
-            "lastWinner": {
-                "driverId": "max_verstappen",
-                "name": "Max Verstappen",
-                "constructorId": "red_bull",
-                "constructor": "Red Bull",
-                "season": 2025
-            },
-            "nextRace": {
-                "season": 2026,
-                "round": 23,
-                "raceName": "Abu Dhabi Grand Prix",
-                "date": "2026-12-06",
-                "time": "13:00:00Z"
-            }
-        },
         {
             "circuitId": "albert_park",
             "name": "Albert Park Circuit",
@@ -669,6 +637,32 @@
                 "name": "Andrea Kimi Antonelli",
                 "constructorId": "mercedes",
                 "constructor": "Mercedes",
+                "season": 2026
+            },
+            "nextRace": null
+        },
+        {
+            "circuitId": "yas_marina",
+            "name": "Yas Marina Circuit",
+            "shortName": "Yas Marina",
+            "location": {
+                "locality": "Abu Dhabi",
+                "country": "UAE",
+                "lat": 24.4672,
+                "long": 54.6031
+            },
+            "status": "current",
+            "hasGuide": true,
+            "lengthKm": 5.281,
+            "turns": 16,
+            "firstSeason": 2009,
+            "lastSeason": 2026,
+            "raceCount": 18,
+            "lastWinner": {
+                "driverId": "max_verstappen",
+                "name": "Max Verstappen",
+                "constructorId": "red_bull",
+                "constructor": "Red Bull",
                 "season": 2026
             },
             "nextRace": null

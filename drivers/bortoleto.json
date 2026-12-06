@@ -2,11 +2,11 @@
     "driverId": "bortoleto",
     "driverCode": "BOR",
     "driverNumber": "5",
-    "lastUpdate": "2026-11-30T23:27:42.972689",
+    "lastUpdate": "2026-12-06T18:45:36.236614",
     "totalWins": 0,
     "totalPodiums": 0,
     "totalPoles": 0,
-    "totalDNFs": 6,
+    "totalDNFs": 7,
     "seasonWins": {
         "2025": 0,
         "2026": 0
@@ -21,7 +21,7 @@
     },
     "seasonDNFs": {
         "2025": 5,
-        "2026": 1
+        "2026": 2
     },
     "poles": {
         "2025": [],
@@ -40,7 +40,8 @@
             "Las Vegas Grand Prix": "Retired"
         },
         "2026": {
-            "Singapore Grand Prix": "Retired"
+            "Singapore Grand Prix": "Retired",
+            "Abu Dhabi Grand Prix": "Retired"
         }
     },
     "fastLaps": {
@@ -92,7 +93,8 @@
             "Mexico City Grand Prix": "1:20.872",
             "Brazilian Grand Prix": "1:14.940",
             "Las Vegas Grand Prix": "1:37.087",
-            "Qatar Grand Prix": "1:27.928"
+            "Qatar Grand Prix": "1:27.928",
+            "Abu Dhabi Grand Prix": "1:29.754"
         }
     },
     "finalStandings": {
@@ -253,6 +255,9 @@
                 },
                 "Qatar Grand Prix": {
                     "points": 15.0
+                },
+                "Abu Dhabi Grand Prix": {
+                    "points": 15.0
                 }
             }
         }
@@ -311,7 +316,8 @@
                 "Mexico City Grand Prix": "8",
                 "Brazilian Grand Prix": "16",
                 "Las Vegas Grand Prix": "12",
-                "Qatar Grand Prix": "10"
+                "Qatar Grand Prix": "10",
+                "Abu Dhabi Grand Prix": "20"
             }
         }
     },
@@ -369,7 +375,8 @@
                 "Mexico City Grand Prix": "13",
                 "Brazilian Grand Prix": "19",
                 "Las Vegas Grand Prix": "13",
-                "Qatar Grand Prix": "13"
+                "Qatar Grand Prix": "13",
+                "Abu Dhabi Grand Prix": "16"
             }
         }
     },
@@ -606,6 +613,11 @@
                     "",
                     "",
                     "N/A"
+                ],
+                "Abu Dhabi Grand Prix": [
+                    "1:25.476",
+                    "",
+                    "N/A"
                 ]
             }
         }
@@ -646,11 +658,11 @@
     },
     "avgRacePositions": {
         "2025": 14.25,
-        "2026": 12.285714285714286
+        "2026": 12.636363636363637
     },
     "avgQualiPositions": {
         "2025": 14.208333333333334,
-        "2026": 13.19047619047619
+        "2026": 13.318181818181818
     },
     "rates": {
         "wins": {
@@ -667,13 +679,13 @@
         },
         "DNFs": {
             "2025": 0.20833333333333334,
-            "2026": 0.047619047619047616
+            "2026": 0.09090909090909091
         }
     },
     "winRate": 0.0,
     "podiumRate": 0.0,
     "poleRate": 0.0,
-    "dnfRate": 0.13333333333333333,
+    "dnfRate": 0.15217391304347827,
     "ptwConRate": {
         "2025": -1,
         "2026": -1
@@ -726,7 +738,8 @@
             "Mexico City Grand Prix": 5,
             "Brazilian Grand Prix": 3,
             "Las Vegas Grand Prix": 1,
-            "Qatar Grand Prix": 3
+            "Qatar Grand Prix": 3,
+            "Abu Dhabi Grand Prix": -4
         }
     },
     "raceResults": {
@@ -1376,6 +1389,20 @@
                 "constructorId": "audi",
                 "fastestLapRank": 15,
                 "shared": false
+            },
+            "23": {
+                "raceName": "Abu Dhabi Grand Prix",
+                "position": 20,
+                "positionText": "R",
+                "classified": false,
+                "grid": 16,
+                "points": 0.0,
+                "status": "Retired",
+                "outcome": "retired",
+                "cause": "unknown",
+                "constructorId": "audi",
+                "fastestLapRank": 18,
+                "shared": false
             }
         }
     },
@@ -1471,7 +1498,7 @@
     },
     "seasonStarts": {
         "2025": 24,
-        "2026": 21
+        "2026": 22
     },
-    "totalStarts": 45
+    "totalStarts": 46
 }
